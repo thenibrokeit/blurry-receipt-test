@@ -1,0 +1,2 @@
+Read this receipt and give me the details as JSON: {"store": "...", "date": "YYYY-MM-DD", "items": [{"name": "...", "price": 0.00}], "total": 0.00}
+Reply with the JSON only.
